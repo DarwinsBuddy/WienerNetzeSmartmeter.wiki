@@ -92,6 +92,7 @@ stat_types:
 2. Remove statistics (recorder) data
 
 [![Open your Home Assistant instance and show your Energy configuration panel.](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=recorder.purge_entities) 
+
     - Navigate to Developer tools -> Actions -> Recorder: Purge entities
     - Select all sensors (start with AT001)
     - Deactivate `Domains to remove` and `Entity globs to remove`
@@ -111,6 +112,27 @@ stat_types:
 8. Reboot HomeAssistant
 9. Add the integration `WienerNetzeSmartmeter` again
 
+## [How can I add a new Smartmeter type?](#add-new-type)
+
+What we would need is potential additional calls in the smartmeter dashboard of Wiener Netze, which may not appear on a an account not owning a PV counter.
+
+Best way to get this:
+
+1. access&login https://smartmeter-web.wienernetze.at/#/welcome
+![welcome page](https://user-images.githubusercontent.com/490836/218052074-cfd706c4-4297-4587-8e92-7dc9535b5041.png)
+
+2. Hit F12, select Network, Disable cache, filter for Fetch/XHR calls and reload the tab.
+![calls](https://user-images.githubusercontent.com/490836/218052589-17991d05-4a54-47ae-b161-07d64f2cda67.png)
+
+3. select and copy the response from all of the above marked calls and paste them here (anonymized) respectively. (If you have privacy concerns, we can share them on another channel, just contact me via email)
+![call](https://user-images.githubusercontent.com/490836/218055046-86b9e031-e536-49ee-81a3-9f8b754e3a6e.png)
+
+4. If there are other calls that you don't see in above screenshot please also post them with their respective responses. (Maybe we don't have all information necessary for feeding the PV sensor).
+
+5. Create an issue with the information collected and we will have a look.
+
+Thanks a lot for the effort. :heart: 
+
 ## [General Troubleshooting](#general-trobleshooting)
 
 If problems still occur, a good starting point for identifying them is to activate debug logging in the integration:
@@ -120,7 +142,6 @@ If problems still occur, a good starting point for identifying them is to activa
 4. deactivate the debug logging - a log should be downloaded automatically
 5. post the relevant parts, i.e. error messages etc. here
 ![wnsm_integration](https://github.com/DarwinsBuddy/WienerNetzeSmartmeter/assets/16376109/9920f115-1f31-4db1-8ef0-776b92617f5e)
-
 
 ## [Deprecated information](#deprecated)
 <details>
