@@ -27,7 +27,7 @@ Eventually you will just need two sensors from now on:
 * `sensor.at001000000000XXX` for your daily meter readings
 * `wnsm:at001000000000XXX` for your statistics data
 
-Please make sure that you import the later (i.e. `wnsm:....`) into your Energy dashboard and use this one for your costs sensors.
+Please make sure that you import the latter (i.e. `wnsm:....`) into your Energy dashboard and use this one for your costs sensors.
 
 If there are any other statistics sensors present related to WNSM, you can safely delete them.
 
