@@ -5,7 +5,7 @@ This integration uses the Wiener Netze B2C API, which serves **at earliest** you
 in the morning at the **day after your consumption**. The integration checks every hour if new data is available and will update
 automatically. If you have a brand new smart meter give the API a few days to expose your data.
 
-## Why does my login not work?
+## [Why does my login not work?](#login-not-working)
 Please use the login credentials you're usually using at https://smartmeter-web.wienernetze.at/ (which should be the same as for your log.wien login)
 Other oauth providers are not supported yet (e.g. google, etc.)
 
