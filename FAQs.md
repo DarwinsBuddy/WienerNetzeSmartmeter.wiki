@@ -89,6 +89,7 @@ stat_types:
 
 ## [How can I start over with a fresh data import?](#data-wipe)
 1. Navigate to the energy configuration and remove the sensors for consumption and feed-in
+
 ![grafik](https://github.com/DarwinsBuddy/WienerNetzeSmartmeter/assets/16376109/dfcac803-47cd-4bbe-ace9-c3ce32c17885)
 2. Remove statistics (recorder) data
 
