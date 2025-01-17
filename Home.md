@@ -5,4 +5,4 @@ If you have troubles with your smart meter, please do not create issues or discu
 
 ### Overview
 
-[FAQs](github.com/DarwinsBuddy/wiki/FAQs)
+[FAQs](https://github.com/DarwinsBuddy/WienerNetzeSmartmeter/wiki/FAQs)
