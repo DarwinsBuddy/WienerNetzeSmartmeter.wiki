@@ -1,5 +1,3 @@
-# FAQs
-
 Thanks for all of the interest this project has gained and also for your ideas and feedback.
 
 ## [How often are the sensors updated?](#update-frequency)
